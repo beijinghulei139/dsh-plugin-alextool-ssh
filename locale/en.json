@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Alextool SSH",
+    "description": "Manage SSH servers and open interactive terminals inside DeepSeek Harness. Find Alextool SSH in the left sidebar, then add a server and choose Save or Save and connect. It includes encrypted local password storage, server categories, masked addresses, host-key pinning, live CPU and memory for Linux hosts, SFTP file and folder upload, master-password encrypted backup and restore, Chinese input and 10 themes. Password authentication only; no private keys, port forwarding or downloads. Credentials stay on this machine under the DSH data directory. The interface is Simplified Chinese only."
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: alextool-ssh
+      name: 'dsh-plugin-alextool-ssh'

@@ -1,0 +1,75 @@
+{
+  "name": "dsh-plugin-alextool-ssh",
+  "version": "1.0.0",
+  "private": false,
+  "description": "SSH server workbench with an interactive terminal, encrypted local credential vault, SFTP uploads and encrypted backups for DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "server.mjs",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md"
+  ],
+  "scripts": {
+    "build:server": "node scripts/build-server.mjs",
+    "build:client": "node scripts/build-client.mjs",
+    "build": "npm run build:server && npm run build:client",
+    "test": "node --test \"test/*.test.mjs\"",
+    "check": "node --check index.js && node --check server.mjs && node --check client.js && npm test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2",
+    "node": ">=24.0.0"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "ssh2": "^2.0.0"
+  },
+  "main": "./index.js",
+  "author": {
+    "name": "hulei",
+    "url": "https://github.com/beijinghulei139"
+  },
+  "homepage": "https://github.com/beijinghulei139/dsh-plugin-alextool-ssh#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/beijinghulei139/dsh-plugin-alextool-ssh"
+  },
+  "bugs": {
+    "url": "https://github.com/beijinghulei139/dsh-plugin-alextool-ssh/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "ssh",
+    "sftp",
+    "terminal",
+    "xterm"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
