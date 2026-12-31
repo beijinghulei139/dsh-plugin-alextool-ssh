@@ -13,8 +13,8 @@
 - GitHub 仓库已创建并推送：<https://github.com/beijinghulei139/dsh-plugin-alextool-ssh>
 - 仓库已添加 `dsh-plugin` topic。
 - 仓库创建已满 1 天（CI 自动检查）。
-- 已创建 GitHub Release `v1.0.0` 并上传预构建包 `dsh-plugin-alextool-ssh-1.0.0.tgz`；条目中的 `tarball` 字段指向它，作为 npm 不可用时的回退安装来源。
-- 建议发布 npm 包 `dsh-plugin-alextool-ssh`；发布后确认 registry 的 `latest` 和 tarball 可访问。没有 npm 包时，市场仍可通过 GitHub Release tarball 安装。
+- 已创建 GitHub Release `v1.0.0` 并上传预构建包 `dsh-plugin-alextool-ssh-1.0.0.tgz`；条目中的 `tarball` 字段指向它。
+- 本项目当前跳过 npm 发布，通过 GitHub Release 预构建包分发；无需 npm 账号即可提交收录。
 - 仓库根目录存在 `dsh.bundle` 声明（本仓库已有）。
 
 ## 提交步骤

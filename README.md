@@ -27,25 +27,29 @@
 
 ## 安装与使用
 
-### 从 npm 安装
+### 从 GitHub Release 安装（推荐）
 
-`dsh-plugin-alextool-ssh` 发布到 npm 后，在 DSH 的 **Plugins（插件）** 页面点击 **Add plugin（添加插件）**，输入包名 `dsh-plugin-alextool-ssh` 安装；也可以使用命令行：
+当前版本通过 GitHub Release 预构建包分发，**未发布到 npm**，无需 npm 账号。在 DSH 的 **Plugins（插件）** 页面点击 **Add plugin（添加插件）**，填入预构建包地址：
 
-```sh
-dsh plugin --profile web add dsh-plugin-alextool-ssh
+```text
+https://github.com/beijinghulei139/dsh-plugin-alextool-ssh/releases/download/v1.0.0/dsh-plugin-alextool-ssh-1.0.0.tgz
 ```
 
-请把 `web` 换成实际使用的 profile；DSH 桌面端建议直接在 **Plugins** 页面安装，因为桌面端使用自己的 profile。若刚发布的新版本因 pnpm 的发布等待期未立即安装，可明确指定版本：
+或使用命令行：
 
 ```sh
-dsh plugin --profile web add dsh-plugin-alextool-ssh@1.0.0
+dsh plugin --profile web add https://github.com/beijinghulei139/dsh-plugin-alextool-ssh/releases/download/v1.0.0/dsh-plugin-alextool-ssh-1.0.0.tgz
 ```
 
-### 从 GitHub 安装
+请把 `web` 换成实际使用的 profile；DSH 桌面端建议直接在 **Plugins** 页面安装，因为桌面端使用自己的 profile。
+
+### 从 GitHub 源码安装
 
 ```sh
 dsh plugin --profile web add github:beijinghulei139/dsh-plugin-alextool-ssh
 ```
+
+仓库已包含构建好的 `client.js` 和 `server.mjs`，没有 `prepare`/`postinstall` 脚本，无需允许构建脚本。
 
 ### 从本地目录安装（开发）
 
