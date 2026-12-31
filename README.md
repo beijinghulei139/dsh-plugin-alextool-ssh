@@ -124,5 +124,5 @@ npm run check        # 语法检查 + 测试
 ## 许可与致谢
 
 - 参考项目：Minimax SSH（MiniMax Code 社区插件，作者 hulei，MIT）。原始许可与修改说明见 `LICENSE`、`NOTICE.md`。
-- 插件市场收录信息：[submission/beijinghulei139__dsh-plugin-alextool-ssh.yml](submission/beijinghulei139__dsh-plugin-alextool-ssh.yml)；提交说明见 [submission/README.md](submission/README.md)。
+- 插件市场收录信息：[beijinghulei139__dsh-plugin-alextool-ssh.yml](https://github.com/beijinghulei139/dsh-plugin-alextool-ssh/blob/main/submission/beijinghulei139__dsh-plugin-alextool-ssh.yml)；提交说明见 [submission/README.md](https://github.com/beijinghulei139/dsh-plugin-alextool-ssh/blob/main/submission/README.md)。
 - 内置第三方组件：xterm.js 6.0.0、@xterm/addon-fit 0.11.0、ssh2 2.0.0，均为 MIT；详见 `NOTICE.md`。
